@@ -1,0 +1,275 @@
+# Sounds that ElevenLabs makes from a sentence. Its terms do not allow passing such sounds on as files, so this is the
+# list of sentences instead. `town sounds myfilm --fill` makes the ones a film uses with your own key, once; until then
+# they stay silent. The other sounds (assets/sounds) come with the download.
+
+[bells]
+seconds = 8
+text = "Distant Russian orthodox church bells ringing over a big city at sunset, wide and calm, no music"
+
+[blizzard]
+seconds = 12
+text = "Howling snow blizzard wind, cold open plain, steady, no music, no voices"
+
+[bronze_hit]
+seconds = 2
+text = "Heavy iron cannonball strikes a big bronze shield, one loud deep gong-like clang and ricochet whizz, no music"
+
+[bubble]
+seconds = 0.6
+text = "one small soap bubble pops, cartoon, dry"
+
+[burner]
+seconds = 6
+text = "Loud gas bunsen burner flame roaring steadily, close, starts with an ignition whoosh, no music"
+
+[cage_clang]
+seconds = 2.0
+text = "heavy iron cage door slams shut, one single very loud metallic clang with a long ring, lock snaps"
+
+[cage_door]
+seconds = 3
+text = "Rusty iron cage door slowly creaking open by itself, long eerie squeak, close, dry, no music"
+
+[cage_roll]
+seconds = 5
+text = "Heavy iron cage on small rusty wheels rolling slowly over a wooden floor, loud rhythmic squeaking, no voices, no music"
+
+[cart]
+seconds = 6
+text = "Old wooden horse cart rattling fast over a dirt road, wheels creaking, horse trotting, no voices, no music"
+
+[chair]
+seconds = 1
+text = "Wooden folding camp chair snapped open and set down, creak of canvas as a heavy man sits, no music"
+
+[cheer]
+seconds = 6
+text = "Huge army of men cheering and roaring in triumph on an open field, thousands of voices, no music"
+
+[column]
+seconds = 8
+text = "Marching column of soldiers in deep snow, steady synchronized crunching boots, no voices, no music"
+
+[corridor_run]
+seconds = 4.0
+text = "fat old man running fast down an empty school corridor, quick heavy boot steps with echo, medals jingling, puffing"
+
+[cups]
+seconds = 1.5
+text = "Many wooden cups slammed on a wooden table at the same moment, one hard bang and rattle, no voices, no music"
+
+[dawn]
+seconds = 8
+text = "Calm early morning in the mountains above the sea, a few birds waking up, light breeze, no music, no voices"
+
+[door]
+seconds = 2
+text = "Heavy double wooden doors slam shut with a big echoing boom and an iron latch, no music"
+
+[door_blast]
+seconds = 2.5
+text = "cannonball smashes heavy wooden double doors to pieces, big splintering wood crash, planks and debris falling, cinematic, close"
+
+[feast]
+seconds = 6
+text = "Hundreds of warriors eating breakfast at long wooden tables outdoors, bowls and cups, low rough laughter, no clear words, no music"
+
+[flee]
+seconds = 4
+text = "Large crowd running away in panic over grass, many fast footsteps, equipment clattering, fading into distance, no voices, no music"
+
+[freeze]
+seconds = 3
+text = "Water flash-freezing into thick ice, rapid sharp crackling and creaking, ending in a solid glassy clunk, close, dry, no music"
+
+[galley]
+seconds = 8
+text = "Huge ancient warship at sea, hundreds of oars pulling to a slow deep drum beat, wood creaking, waves, no voices, no music"
+
+[guard_rise]
+seconds = 3
+text = "A hundred soldiers stand up quietly from behind rocks, leather belts creak, muskets lifted, then a hard click of many musket hammers being cocked together, no voices, no music"
+
+[gull]
+seconds = 2
+text = "One single seagull cry on an empty beach, no music"
+
+[gulp]
+seconds = 1
+text = "One nervous loud cartoon gulp swallow, close, dry, no music"
+
+[gun_fall]
+seconds = 4
+text = "Heavy bronze cannon tumbles down a rocky cliff, hits the rocks several times, falling further away, echo in the mountains, no music"
+
+[handbell]
+seconds = 2.5
+text = "Old brass school hand bell rung hard by hand, end of the lesson, fast clanging, close and bright, no music, no voices"
+
+[haul]
+seconds = 6
+text = "Men dragging a very heavy wooden sledge up a snowy mountain with ropes, crunching snow, rope creaking, groaning breath, no words, no music"
+
+[horse_jump]
+seconds = 3
+text = "Heavy cavalry horses burst in, leap over a wall and land hard in dirt, armor rattling, snorting, powerful, no music"
+
+[ice_fall]
+seconds = 3
+text = "Huge block of ice tips over, hits the next, dominoes of ice blocks crashing onto snow, heavy and glassy, no music"
+
+[ice_run]
+seconds = 5
+text = "Long rippling chain of ice cracking and snapping one after another across a frozen lake, accelerating, crisp, no music"
+
+[ice_thud]
+seconds = 2
+text = "Very heavy ice block set down on a wooden floor with a deep thump and small ice rattle, no music"
+
+[ignite]
+seconds = 2
+text = "Sudden big whoosh of a wooden house catching fire, deep flame burst, no music"
+
+[kneel]
+seconds = 2
+text = "Hundreds of armored soldiers drop to one knee at the same moment, one heavy synchronized thud with metal rattle, open field, no voices, no music"
+
+[knock]
+seconds = 3
+text = "Several fists banging on a glass door from outside, muffled, urgent, no voices, no music"
+
+[legion]
+seconds = 6
+text = "Ten thousand Roman legionaries marching in step on a dirt road, heavy synchronized footsteps with armor clinking, no voices, no music"
+
+[match]
+seconds = 4
+text = "Slow burning cannon fuse hissing quietly very close, no music"
+
+[meow]
+seconds = 1.5
+text = "One short bored cat meow in an empty street with echo, no music"
+
+[night]
+seconds = 8
+text = "Quiet mountain night, crickets, light wind, a few burning torches fluttering close, no music, no voices"
+
+[paper_slap]
+seconds = 1
+text = "Two sheets of paper held up and snapped flat, crisp, close, no music"
+
+[pebbles]
+seconds = 2
+text = "Small pebbles rattling and jumping on a wooden plank because of a deep approaching rumble, close, no music"
+
+[plate]
+seconds = 1
+text = "Clay plate set down on a wooden table, gentle, close, a little sizzle of hot meat, no music"
+
+[rope_snap]
+seconds = 1.5
+text = "Thick hemp rope under great tension suddenly snaps with a loud crack and whips through the air, no music"
+
+[rowing]
+seconds = 5
+text = "Small wooden rowing boat gliding on calm water at night, oar creak and soft water, no music"
+
+[run_army]
+seconds = 5
+text = "Thousands of armored men running fast over dry ground, trampling feet, clinking metal, dust, no words, no music"
+
+[sabre]
+seconds = 1.5
+text = "Cavalry sabre drawn fast from a metal scabbard, bright ringing steel, no music"
+
+[sand_step]
+seconds = 0.8
+text = "one heavy leather boot steps down onto wet sand, close"
+
+[sea]
+seconds = 12
+text = "Calm sea waves lapping on a small rocky island, distant gulls, no music"
+
+[shields_drop]
+seconds = 2.5
+text = "A few last bronze shields and spears fall on stony ground and roll until they lie still, quiet battlefield, no music"
+
+[shields_up]
+seconds = 2
+text = "Hundreds of heavy bronze shields locked together one after another in a fast wave, metallic clatter rippling from left to right, no voices, no music"
+
+[ship_break]
+seconds = 3
+text = "Big wooden ship smashes on rocks and breaks in two, loud splintering timber, water crashing, no music"
+
+[shiver]
+seconds = 3
+text = "Man shivering with chattering teeth, close, no voice words, no music"
+
+[shove]
+seconds = 2
+text = "Wall of soldiers with big shields shoves forward against another shield wall, one massive crunch of wood on bronze, men grunting together, no music"
+
+[snore]
+seconds = 4
+text = "Old fat man snoring peacefully, slow and deep, close, no music"
+
+[spears]
+seconds = 4
+text = "Ancient battle close, spears stabbing on shields, bronze and iron clashing, short grunts, dense, no music"
+
+[step]
+seconds = 2
+text = "Thousands of armored soldiers all take one step back at the same moment on grass, one massive synchronized stomp, no music"
+
+[storm]
+seconds = 8
+text = "Violent storm at sea, howling wind, huge waves crashing, thunder, no music, no voices"
+
+[summer]
+seconds = 8
+text = "Hot summer wheat field, crickets and cicadas, light breeze, no music, no voices"
+
+[tear]
+seconds = 3
+text = "Cannonballs rip through ranks of men in bronze armor, shields and spears thrown through the air and clattering down, dirt bursts, no screams, no music"
+
+[throw_fire]
+seconds = 1.8
+text = "dry paper roll lands in a bonfire and flares up, whoosh of flames and crackle"
+
+[thunder]
+seconds = 5
+text = "Enormous close lightning strike crack followed by deep rolling thunder, no rain, no music"
+
+[torch_march]
+seconds = 6
+text = "Column of soldiers walking carefully on a gravel mountain path at night, many soft footsteps, armor scales clinking, torches fluttering, no voices, no music"
+
+[torches_on]
+seconds = 1.5
+text = "Row of torches catches fire one after another very fast, whoosh whoosh whoosh, no music"
+
+[turn]
+seconds = 2
+text = "Thousands of soldiers turn around at the same moment, two hard synchronized boot stomps, equipment rattle, no voices, no music"
+
+[volley]
+seconds = 2.5
+text = "Hundred muskets fire together in one crisp sharp volley, close, with a canyon echo, no music"
+
+[war_cry]
+seconds = 2
+text = "Three hundred men shout one short deep war cry together, thunderous HA-OOH, outdoors in a canyon, no music"
+
+[whoosh]
+seconds = 2
+text = "Hundreds of cloth coats thrown off into the air at once, big fabric whoosh, no music"
+
+[window_jump]
+seconds = 2.5
+text = "several soldiers jump out of windows one after another and land in deep soft snow, short panicked yells, thumps"
+
+[window_open]
+seconds = 1.0
+text = "old wooden sash window flies open with a bang"

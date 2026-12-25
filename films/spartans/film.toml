@@ -1,0 +1,29 @@
+title = "Napoleon vs 300 Spartans"
+grade = "war"       # the colours of the finished picture: pipeline/grade.py
+
+[cover]             # pipeline/cover.py
+shot = "T50"
+title = ["NAPOLEON", "VS *300 SPARTANS*"]
+tag = "PART 3"
+
+[captions]          # pipeline/captions.py
+color = "#ffd633"   # the spoken word, when the narrator talks
+speakers = { Napoleon = "#78c8ff", Leonidas = "#8ceb78" }
+# where a line breaks into phrases, for lines that the automatic way does not cut well
+breaks = [
+    "In this town, | you get | a legendary | commander to fight | your exams!",
+    "But if he loses | even one exam, | he's gone | forever!",
+    "It sent | three hundred Spartans | to hold | one narrow road.",
+    "Then my friend Leo | sent Xerxes, | the king who | beat them | in real life,",
+    "On Wednesday, | even chemistry | gave up.",
+    "with a thousand ships.",
+    "But that path | was only | four men wide.",
+    "Why are you all | standing there | like frightened | children?",
+    "Then he turned | around and ran.",
+    "The same trick | they used on Caesar.",
+    "Ready your breakfast | and eat hearty!",
+    "And that's where | he had hidden | his best men.",
+    "And I am | Napoleon!",
+    "The front | tried to run. | The back | kept pushing.",
+]
+swap = { "lost:Sir" = "Sir..." }   # written differently from how it is spoken

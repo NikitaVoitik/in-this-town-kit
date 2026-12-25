@@ -1,0 +1,25 @@
+title = "The starter film"
+grade = "plain"         # the colours of the finished picture: "plain", "war", or your own (pipeline/grade.py)
+start = 0.15            # seconds before the first word
+
+# Who speaks. Put the id of an ElevenLabs voice here and your key in .env, then run `town voices`.
+# Without them everybody hums, which is enough to build the whole film.
+[voices.narrator]
+# id = "..."
+# pitch = 1.2           # 1.2 = higher and faster, like a record that runs too fast
+# speed = 0.95          # faster or slower, same pitch
+
+[voices.Napoleon]
+# id = "..."
+
+[voices.Max]
+# id = "..."
+
+[cover]
+shot = "S3"
+frame = 10
+title = ["NAPOLEON", "DOES MY *HOMEWORK*"]
+
+[captions]
+color = "#ffd633"       # the word that is being said
+speakers = { Napoleon = "#78c8ff", Max = "#8ceb78" }

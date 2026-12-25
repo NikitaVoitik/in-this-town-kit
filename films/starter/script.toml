@@ -1,0 +1,22 @@
+# Every line that is spoken. `id` is the name that shots.toml uses for it. More fields: pipeline/voices.py
+
+[[line]]
+id = "forgot"
+text = "On Monday, Max forgot his homework."
+
+[[line]]
+id = "called"
+text = "So he called Napoleon!"
+gap = 0.5
+
+[[line]]
+id = "how"
+who = "Napoleon"
+text = "How many men do you need?"
+gap = 0.35
+
+[[line]]
+id = "all"
+who = "Max"
+text = "All of them."
+gap = 1.6

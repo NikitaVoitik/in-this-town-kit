@@ -1,0 +1,413 @@
+# What is said, line by line. `town voices spartans` puts it together.
+#
+# The lines are finished recordings from the assets of this film (audio = ...). Take the `audio` away to have a line
+# spoken by the voice of film.toml instead; every shot, the lips and the captions follow the new length by themselves.
+#
+# "a hum": in the published film this line is a clip from a film or an old recording. It is not ours to pass on, so here
+# somebody hums it in the same rhythm. Put your own recording into films/spartans/voice and name it in `audio`.
+
+[[line]]
+id = "town"
+text = "In this town, you get a legendary commander to fight your exams!"
+audio = "town.flac"
+gap = 0.06
+
+[[line]]
+id = "got"
+text = "I got Napoleon!"
+audio = "got.flac"
+gap = 0.42
+
+[[line]]
+id = "shorter"
+text = "He's shorter than me."
+audio = "shorter.flac"
+gap = 0.16
+
+[[line]]
+id = "notbuilt"
+who = "Napoleon"
+text = "I'm not built like other men."
+audio = "notbuilt.flac"       # a hum
+gap = 0.22
+
+[[line]]
+id = "lose"
+text = "But if he loses even one exam, he's gone forever!"
+audio = "lose.flac"
+gap = 0.4667
+
+[[line]]
+id = "monday"
+text = "On Monday, math surrendered!"
+audio = "monday.flac"
+gap = 0.1
+
+[[line]]
+id = "tuesday"
+text = "On Tuesday, physics did!"
+audio = "tuesday.flac"
+gap = 0.08
+
+[[line]]
+id = "wednesday"
+text = "On Wednesday, even chemistry gave up!"
+audio = "wednesday.flac"
+gap = 0.34
+
+[[line]]
+id = "equals"
+who = "Napoleon"
+text = "My enemies are many. My equals are none."
+audio = "equals.flac"       # a hum
+gap = 0.42
+
+[[line]]
+id = "geo"
+text = "Then came geography!"
+audio = "geo.flac"
+gap = 0.12
+
+[[line]]
+id = "sent"
+text = "It sent three hundred Spartans to hold one narrow road."
+audio = "sent.flac"
+gap = 0.18
+
+[[line]]
+id = "topass"
+text = "To pass, you had to get past them."
+audio = "topass.flac"
+gap = 0.26
+
+[[line]]
+id = "lay"
+who = "Messenger"
+text = "Spartans! Lay down your weapons!"
+audio = "lay.flac"       # a hum
+gap = 0.3
+
+[[line]]
+id = "come"
+who = "Leonidas"
+text = "Come and get them!"
+audio = "come.flac"       # a hum
+gap = 0.55
+
+[[line]]
+id = "fired"
+text = "So Napoleon fired every cannon he had."
+audio = "fired.flac"
+gap = 1.7
+
+[[line]]
+id = "notone"
+text = "Not one shield moved."
+audio = "notone.flac"
+gap = 0.95
+
+[[line]]
+id = "rest"
+who = "Napoleon"
+text = "Tell the men to rest."
+audio = "rest.flac"       # a hum
+gap = 0.6
+
+[[line]]
+id = "max"
+text = "My friend Max couldn't rest!"
+audio = "max.flac"
+gap = 0.16
+
+[[line]]
+id = "caesar"
+text = "He sent his commander, Julius Caesar, and ten thousand legionaries."
+audio = "caesar.flac"
+gap = 0.24
+
+[[line]]
+id = "butroad"
+text = "But the road was only twenty men wide."
+audio = "butroad.flac"
+gap = 0.18
+
+[[line]]
+id = "twenty"
+text = "So it was twenty against twenty, and those twenty were Spartans."
+audio = "twenty.flac"
+gap = 0.34
+
+[[line]]
+id = "step"
+text = "Step by step, Caesar pushed them back, until they turned and ran."
+audio = "step.flac"
+gap = 0.34
+
+[[line]]
+id = "won"
+text = "Caesar thought he'd won, and chased them."
+audio = "won.flac"
+gap = 0.4
+
+[[line]]
+id = "stopped"
+text = "And the Spartans stopped running."
+audio = "stopped.flac"
+gap = 0.32
+
+[[line]]
+id = "nothing"
+who = "Leonidas"
+text = "Give them nothing! But take from them everything!"
+audio = "nothing.flac"       # a hum
+gap = 1.7
+
+[[line]]
+id = "front"
+text = "The front tried to run."
+audio = "front.flac"
+gap = 0.16
+
+[[line]]
+id = "back"
+text = "The back kept pushing."
+audio = "back.flac"
+gap = 2.3
+
+[[line]]
+id = "cgone"
+text = "Caesar was gone."
+audio = "cgone.flac"
+gap = 0.7
+
+[[line]]
+id = "leo"
+text = "Then my friend Leo sent Xerxes, the king who beat them in real life, with a thousand ships."
+audio = "leo.flac"
+gap = 1.45
+
+[[line]]
+id = "storm"
+text = "A storm sank them."
+audio = "storm.flac"
+gap = 1.7667
+
+[[line]]
+id = "path"
+text = "So at night, Xerxes took his old secret path around the mountain."
+audio = "path.flac"
+gap = 0.6
+
+[[line]]
+id = "guess"
+who = "Leonidas"
+text = "Let me guess. You must be Xerxes."
+audio = "guess.flac"       # a hum
+gap = 0.55
+
+[[line]]
+id = "four"
+text = "But that path was only four men wide."
+audio = "four.flac"
+gap = 2.45
+
+[[line]]
+id = "beat"
+text = "Sir, they beat Caesar."
+audio = "beat.flac"
+gap = 0.1
+
+[[line]]
+id = "beat2"
+text = "They beat Xerxes."
+audio = "beat2.flac"
+gap = 0.4
+
+[[line]]
+id = "children"
+who = "Napoleon"
+text = "Why are you all standing there like frightened children?"
+audio = "children.flac"
+gap = 0.45
+
+[[line]]
+id = "because"
+text = "Because we were."
+audio = "because.flac"
+gap = 0.42
+
+[[line]]
+id = "road"
+text = "The road was closed."
+audio = "road.flac"
+gap = 0.16
+
+[[line]]
+id = "sea"
+text = "The sea was closed."
+audio = "sea.flac"
+gap = 0.16
+
+[[line]]
+id = "pathc"
+text = "The path was closed."
+audio = "pathc.flac"
+gap = 0.34
+
+[[line]]
+id = "only"
+text = "Only the mountain had no guards."
+audio = "only.flac"
+gap = 0.3
+
+[[line]]
+id = "nobody"
+text = "Sir, nobody can cross that."
+audio = "nobody.flac"
+gap = 0.5
+
+[[line]]
+id = "forward"
+who = "Napoleon"
+text = "The way is forward."
+audio = "forward.flac"
+gap = 0.7
+
+[[line]]
+id = "ran"
+text = "Then he turned around and ran."
+audio = "ran.flac"
+gap = 0.35
+
+[[line]]
+id = "trick"
+text = "The same trick they used on Caesar."
+audio = "trick.flac"
+gap = 0.75
+
+[[line]]
+id = "think"
+text = "Sir, they think they've won!"
+audio = "think.flac"
+gap = 0.3
+
+[[line]]
+id = "ground"
+who = "Napoleon"
+text = "Let them think they have the higher ground."
+audio = "ground.flac"       # a hum
+gap = 0.9
+
+[[line]]
+id = "night"
+text = "That night, we dragged the cannons over the top, like he did in the Alps."
+audio = "night.flac"
+gap = 1.8
+
+[[line]]
+id = "five"
+text = "But by five in the morning, half of them had fallen off."
+audio = "five.flac"
+gap = 0.6
+
+[[line]]
+id = "lost"
+text = "Sir."
+audio = "lost.flac"
+gap = 0.06
+
+[[line]]
+id = "lost2"
+text = "we lost."
+audio = "lost2.flac"
+gap = 0.42
+
+[[line]]
+id = "marengo"
+who = "Napoleon"
+text = "I've been in this position before, at the Battle of Marengo. I lost the battle at five o'clock, but I won it back again at seven!"
+audio = "marengo.flac"       # a hum
+gap = 0.55
+
+[[line]]
+id = "seven"
+text = "At seven, the sun came up."
+audio = "seven.flac"
+gap = 0.6
+
+[[line]]
+id = "breakfast"
+who = "Leonidas"
+text = "Ready your breakfast and eat hearty!"
+audio = "breakfast.flac"       # a hum
+gap = 1.35
+
+[[line]]
+id = "see"
+text = "Sir, they can see us!"
+audio = "see.flac"
+gap = 0.34
+
+[[line]]
+id = "good"
+who = "Napoleon"
+text = "Good."
+audio = "good.flac"       # a hum
+gap = 1.45
+
+[[line]]
+id = "turned"
+text = "Every Spartan turned his shield to the mountain."
+audio = "turned.flac"
+gap = 0.4
+
+[[line]]
+id = "nobodyw"
+text = "Now nobody was watching the road."
+audio = "nobodyw.flac"
+gap = 0.22
+
+[[line]]
+id = "hidden"
+text = "And that's where he had hidden his best men."
+audio = "hidden.flac"
+gap = 11.1833
+
+[[line]]
+id = "sparta"
+who = "Leonidas"
+text = "This is Sparta!"
+audio = "sparta.flac"       # a hum
+gap = 2.6
+
+[[line]]
+id = "iam"
+who = "Napoleon"
+text = "And I am Napoleon!"
+audio = "iam.flac"
+gap = 0.5147
+
+[[line]]
+id = "fell"
+text = "On Friday, geography fell."
+audio = "fell.flac"
+gap = 0.28
+
+[[line]]
+id = "before"
+text = "Before breakfast."
+audio = "before.flac"
+gap = 0.45
+
+[[line]]
+id = "topgrade"
+text = "Max and Leo had no commanders left, so they studied on TopGrade and passed on paper."
+audio = "topgrade.flac"
+gap = 0.45
+
+[[line]]
+id = "lamb"
+who = "Napoleon"
+text = "Destiny has brought me this lamb chop."
+audio = "lamb.flac"       # a hum
+gap = 0.85

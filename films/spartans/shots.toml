@@ -1,0 +1,511 @@
+# The shots of the film, in order. How `at` works: engine/timeline.py. A shot is built by shots/<id>.py.
+set = "09 The encirclement"     # the set of every shot that does not name its own
+end = "lamb. + 0.85"
+
+[[shot]]
+id = "Q01"
+at = 0
+set = "05 Spectators and the mountain pass"
+what = "The sky is full of burning trails. In a row of kids one commander after the other crashes into the ground: Kai's Viking, Leo's Xerxes, Max's Caesar. 'In this town, you get a legendary commander to fight your exams.'"
+look = "gold"
+
+[[shot]]
+id = "Q01b"
+at = "got - 0.16"
+set = "05 Spectators and the mountain pass"
+what = "The biggest one comes down right in front of us, the hero is thrown back a step; out of the dust, hand in coat: Napoleon. His cannons and flags drop out of the sky behind him. 'I got Napoleon.'"
+look = "gold"
+
+[[shot]]
+id = "Q02"
+at = "shorter - 0.06"
+set = "05 Spectators and the mountain pass"
+what = "The two side by side, full height: the hero measures with his flat hand from Napoleon's hat to his own chin. 'He's shorter than me.'"
+look = "gold"
+
+[[shot]]
+id = "Q03"
+at = "notbuilt - 0.10"
+set = "05 Spectators and the mountain pass"
+what = "Napoleon close, looks up at him, then at us. 'I'm not built like other men.'"
+look = "gold"
+
+[[shot]]
+id = "Q04"
+at = "lose - 0.14"
+set = "05 Spectators and the mountain pass"
+what = "The rule, shown on somebody else: a girl's samurai has lost, he turns into golden dust and she is left with his helmet; our two watch. 'But if he loses one, he's gone forever.'"
+look = "gold"
+
+[[shot]]
+id = "Q05"
+at = "monday - 0.14"
+set = "05 Spectators and the mountain pass"
+what = "The MATH army charges Napoleon; all his cannons go off over his shoulders and the whole army flies. 'On Monday, math surrendered.'"
+look = "gold"
+
+[[shot]]
+id = "Q06"
+at = "tuesday - 0.08"
+set = "05 Spectators and the mountain pass"
+what = "PHYSICS: guns with white flags, the army with its hands up, Napoleon rides past without a look. 'On Tuesday, physics did.'"
+look = "gold"
+
+[[shot]]
+id = "Q06a"
+at = "wednesday - 0.12"
+set = "05 Spectators and the mountain pass"
+what = "CHEMISTRY throws its muskets into the snow; Kutuzov sits in Ney's iron cage, Alexander has his hands up. Napoleon walks past. 'On Wednesday, even chemistry gave up.'"
+look = "gold"
+
+[[shot]]
+id = "Q06b"
+at = "equals - 0.12"
+set = "05 Spectators and the mountain pass"
+what = "Napoleon on foot between the two beaten armies, MATH on its knees left, PHYSICS hands up right. 'My enemies are many. My equals are none.'"
+look = "gold"
+
+[[shot]]
+id = "Q07"
+at = "geo - 0.20"
+what = "Over the shoulders of Napoleon and the hero: the new place, mountain, narrow road, sea, the GEOGRAPHY banner. 'Then came geography.'"
+
+[[shot]]
+id = "Q08"
+at = "sent - 0.08"
+what = "From above down to the wall: three hundred Spartans close their shields across the road. 'It sent three hundred Spartans to hold one narrow road.'"
+
+[[shot]]
+id = "Q09"
+at = "topass - 0.08"
+what = "Eye height in front of the wall: the spears come down towards us. 'To pass, you had to get past them.'"
+
+[[shot]]
+id = "Q10"
+at = "lay - 0.16"
+what = "The French officer with a white flag, from behind, small before the wall. 'Spartans! Lay down your weapons!'"
+
+[[shot]]
+id = "Q11"
+at = "come - 0.14"
+what = "Leonidas steps out of the wall, close. 'Come and get them!' The shields slam."
+
+[[shot]]
+id = "Q12"
+at = "fired - 0.16"
+what = "The whole row of French cannons, Napoleon behind it. 'So Napoleon fired every cannon he had.'"
+
+[[shot]]
+id = "Q13"
+at = "fired. - 0.02"
+what = "The volley: cannons, then the balls burst on the wall of shields, smoke over everything."
+
+[[shot]]
+id = "Q14"
+at = "notone - 0.14"
+what = "The smoke clears: the wall stands exactly as before. 'Not one shield moved.'"
+
+[[shot]]
+id = "Q15"
+at = "notone. + 0.02"
+what = "One cannonball rolls back and stops at Napoleon's boot."
+
+[[shot]]
+id = "Q16"
+at = "rest - 0.12"
+what = "Napoleon looks from the ball to the wall. 'Tell the men to rest.'"
+
+[[shot]]
+id = "Q17"
+at = "max - 0.16"
+what = "Napoleon already sits at his field table with the map; Max runs past, waving his army on. 'My friend Max couldn't rest.'"
+
+[[shot]]
+id = "Q18"
+at = "caesar - 0.08"
+what = "Caesar in front, ten thousand legionaries fill the plain behind him. 'He sent Julius Caesar and ten thousand legionaries.'"
+
+[[shot]]
+id = "Q19"
+at = "butroad - 0.10"
+what = "From above: the huge army squeezes into the road like sand into a funnel. 'But the road was only twenty men wide.'"
+
+[[shot]]
+id = "Q20"
+at = "twenty - 0.10"
+what = "Straight down on the line where they meet: twenty red against twenty red, everybody behind can only wait; then down to eye height. 'So it was twenty against twenty, and those twenty were Spartans.'"
+
+[[shot]]
+id = "Q21"
+at = "step - 0.14"
+what = "The turtle: a roof of shields pushes, step by step, the Spartans slide back. 'Step by step, Caesar pushed them back,'"
+
+[[shot]]
+id = "Q22"
+at = "step:until - 0.06"
+what = "The Spartans turn round and run. 'until they turned and ran.'"
+
+[[shot]]
+id = "Q23"
+at = "won - 0.14"
+what = "Caesar, sword up, sends everybody after them; from above the neat block pulls into a long loose line. 'Caesar thought he'd won, and chased them.'"
+
+[[shot]]
+id = "Q24"
+at = "stopped - 0.14"
+what = "Running feet stop. Three hundred men turn as one, the shields close. 'And the Spartans stopped running.'"
+
+[[shot]]
+id = "Q25"
+at = "nothing - 0.12"
+what = "Leonidas in the middle of the wall, shouting at his men. 'Give them nothing!'"
+
+[[shot]]
+id = "Q26"
+at = "nothing:But - 0.10"
+what = "From above and behind the wall: they charge the thin line. 'But take from them everything!'"
+
+[[shot]]
+id = "Q27"
+at = "nothing. - 0.10"
+what = "The crash: spears down, the wall hits the loose line at a run, men fly."
+
+[[shot]]
+id = "Q27b"
+at = "front - 0.14"
+what = "From above: the front turns back, the back still pushes on, the crowd in the middle has only one way out, over the edge into the sea. 'The front tried to run. The back kept pushing.'"
+
+[[shot]]
+id = "Q27c"
+at = "back. + 0.10"
+what = "From above, higher: the red wall rolls the whole army up, the road behind it is empty; then Caesar alone, shields on every side."
+
+[[shot]]
+id = "Q28"
+at = "cgone - 0.14"
+what = "Same day: his golden wreath rocks on the water, helmets around it, the road above is empty but for the Spartans. 'Caesar was gone.'"
+
+[[shot]]
+id = "Q30"
+at = "leo - 0.30"
+what = "The royal golden ship: Xerxes on his throne at the bow, Leo beside him with sunglasses. 'Then Leo sent Xerxes, the king who beat them last time,'"
+
+[[shot]]
+id = "Q31"
+at = "leo:with - 0.10"
+what = "Up and back: a thousand sails to the horizon. 'with a thousand ships.'"
+
+[[shot]]
+id = "Q32"
+at = "leo. + 0.10"
+what = "Napoleon from behind looks at the thousand ships, still in the sun. Then the storm comes: the black front rolls over the sky, the ships and him, the sea turns green, rain. 'A storm...'"
+made_from = ["T41", "T42"]     # put together by blends/Q32.py
+
+[[shot]]
+id = "Q34"
+at = "storm:sank - 0.06"
+what = "Close: lightning, the ship breaks in two, the bow rears up out of the water, stands, and goes down. '...sank them.'"
+
+[[shot]]
+id = "Q34b"
+at = "storm:sank - 0.06 + 28f"
+what = "The whole fleet goes under: ships on their side, bows in the air, foam where they were."
+
+[[shot]]
+id = "Q35a"
+at = "path - 0.24"
+what = "Night, the shore: what is left of his army, thousands of men with torches, marches past the wrecks, Xerxes in front. 'So at night, Xerxes took'"
+
+[[shot]]
+id = "Q35"
+at = "path:his - 0.06"
+what = "From above: the red block holds the road; a thread of fire goes round behind the mountain, towards a gap in the rocks, where a small red block stands in its way. 'his old secret path around the mountain.'"
+
+[[shot]]
+id = "Q36"
+at = "guess - 0.30"
+what = "On the path, black night: Xerxes stops, a single man stands in his way, behind him only darkness. Leonidas: 'Let me guess.'"
+
+[[shot]]
+id = "Q37"
+at = "guess:You - 0.14"
+what = "He strikes a torch on his shield; torch after torch goes up behind him: fifty Spartans were standing in the dark. 'You must be Xerxes.' Xerxes' face."
+
+[[shot]]
+id = "Q38a"
+at = "four - 0.16"
+what = "The gap between two cliffs: four shields fill it. Behind Xerxes his whole army is jammed. 'But that path was only four men wide.'"
+
+[[shot]]
+id = "Q38"
+at = "four. + 0.04"
+what = "From above: the fight in the gap. The small red block pushes, the first Persians fly, the torches go out from the front to the back, the last ones run."
+
+[[shot]]
+id = "Q39"
+at = "beat - 0.14"
+what = "Morning, Napoleon's table. Max and Leo stand beside him without commanders. The hero: 'Sir, they beat Caesar. They beat Xerxes.'"
+
+[[shot]]
+id = "Q40"
+at = "children - 0.14"
+what = "Napoleon, close, looks up from the map. 'Why are you all standing there like frightened children?'"
+
+[[shot]]
+id = "Q40b"
+at = "because - 0.10"
+what = "The three of them in a row, exactly like that. 'Because we were.'"
+
+[[shot]]
+id = "Q41"
+at = "road - 0.18"
+what = "One slow move over the map in relief: a red block on the road, a tipped-over ship in the sea, a red block on the path. 'The road was closed. The sea was closed. The path was closed.'"
+
+[[shot]]
+id = "Q42"
+at = "only - 0.12"
+what = "The move ends on the empty mountain top; a blue block is set on it. 'Only the mountain had no guards.'"
+
+[[shot]]
+id = "Q43"
+at = "nobody - 0.14"
+what = "The hero, Napoleon, and behind them the real mountain up to the snow. 'Sir, nobody can cross that.'"
+
+[[shot]]
+id = "Q43b"
+at = "forward - 0.16"
+what = "Napoleon from the front, looks up at the mountain. 'The way is forward.'"
+
+[[shot]]
+id = "Q44"
+at = "ran - 0.14"
+what = "The French army turns round, all at once, Napoleon in front on his horse. 'Then he turned around and ran.'"
+
+[[shot]]
+id = "Q45"
+at = "trick - 0.12"
+what = "From above: the blue column hurries off; near us a few tall bearskin hats sink behind the rocks. 'The same trick they used on Caesar.'"
+
+[[shot]]
+id = "Q46"
+at = "think - 0.30"
+what = "The Spartans cheer, Leonidas on a rock, spear up. The hero looks back over his shoulder: 'Sir, they think they've won!'"
+
+[[shot]]
+id = "Q47"
+at = "ground - 0.12"
+what = "Napoleon, riding off, doesn't look back: 'Let them think they have the higher ground.' The camera leaves him and goes up to the peak."
+
+[[shot]]
+id = "Q48"
+at = "night - 0.20"
+what = "Night, snow: twelve men to a rope drag barrels in hollow tree trunks up the slope. 'That night, we dragged the cannons over the top,'"
+
+[[shot]]
+id = "Q49"
+at = "night:like - 0.10"
+what = "The famous painting: Napoleon on the rearing horse, the rock with HANNIBAL under it. 'like he did in the Alps.' The camera pulls back: it is a mule."
+made_from = ["T44", "T45"]     # put together by blends/Q49.py
+
+[[shot]]
+id = "Q50"
+at = "five - 0.16"
+what = "The rope snaps: a gun slides back down the slope at us and takes three men with it over the edge."
+
+[[shot]]
+id = "Q50b"
+at = "five:half - 0.10"
+what = "From below, under the cliff: guns, hats and men fall past us into the clouds. 'half of them had fallen off.'"
+
+[[shot]]
+id = "Q51"
+at = "lost - 0.20"
+what = "The hero, frost in his hair, sits in the snow. 'Sir... we lost.'"
+
+[[shot]]
+id = "Q52"
+at = "marengo - 0.12"
+what = "Napoleon in the blizzard, close, nearer and nearer. 'I've been in this position before,'"
+
+[[shot]]
+id = "Q52b"
+at = "marengo:at - 0.08"
+what = "The snow turns into powder smoke: Marengo, the burning plain at evening. 'at the Battle of Marengo.'"
+
+[[shot]]
+id = "Q53"
+at = "marengo:I - 0.12"
+what = "Marengo: his whole line runs back past him, the white wall comes on, he does not move. 'I lost the battle at five o'clock,'"
+
+[[shot]]
+id = "Q54"
+at = "marengo:but - 0.10"
+what = "Marengo, seven o'clock: the cavalry comes out of the sun and goes through the white wall. 'but I won it back again'"
+
+[[shot]]
+id = "Q54b"
+at = "marengo:again - 0.06"
+what = "Back on the mountain: every man is on his feet, the ropes are tight, the guns move. 'at seven!'"
+
+[[shot]]
+id = "Q55"
+at = "seven - 0.20"
+what = "The sun comes out of the sea, its light runs down the mountain. 'At seven, the sun came up.'"
+
+[[shot]]
+id = "Q56"
+at = "breakfast - 0.16"
+what = "Behind the wall: half of the Spartans sit down at the long table, the others guard the road. Leonidas: 'Ready your breakfast and eat hearty!'"
+
+[[shot]]
+id = "Q57"
+at = "breakfast. + 0.10"
+what = "A man with the bread at his mouth stops: something glints on the mountain. He jumps up and points."
+
+[[shot]]
+id = "Q58"
+at = "see - 0.14"
+what = "The ledge: the hero lies beside a cannon, far below the tiny Spartans point up. 'Sir, they can see us!'"
+
+[[shot]]
+id = "Q59"
+at = "good - 0.10"
+what = "Napoleon, sun on his face. 'Good.'"
+
+[[shot]]
+id = "Q59b"
+at = "good. + 0.30"
+what = "The breakfast table: everybody jumps up, grabs his shield and runs into the wall. The chop stays, steaming."
+
+[[shot]]
+id = "Q60"
+at = "turned - 0.14"
+what = "From the ledge straight down: the wall across the road swings round like a door and faces the mountain. 'Every Spartan turned his shield to the mountain.'"
+
+[[shot]]
+id = "Q63"
+at = "nobodyw - 0.10"
+what = "Low on the road from the south: only their open sides and backs, nobody looks here. 'Now nobody was watching the road.'"
+
+[[shot]]
+id = "Q64"
+at = "hidden - 0.10"
+what = "Behind the rocks tall bearskin hats rise, one row, then hundreds. 'And that's where he had hidden his best men.'"
+
+[[shot]]
+id = "Q66"
+at = "hidden. + 0.12"
+what = "The hidden men fire first, into the open side."
+
+[[shot]]
+id = "Q67"
+at = "hidden. + 1.90"
+what = "From above: the shields swing back to the road, and now their other side is open to the mountain."
+
+[[shot]]
+id = "Q65"
+at = "hidden. + 3.70"
+what = "Napoleon on the ledge between his cannons. He only nods."
+
+[[shot]]
+id = "Q68"
+at = "hidden. + 4.65"
+what = "The ten cannons on the ledge fire."
+
+[[shot]]
+id = "Q69"
+at = "hidden. + 5.60"
+what = "Straight down: hit from both sides, the red block breaks, shields fly, the Guard walks in."
+
+[[shot]]
+id = "Q70"
+at = "sparta - 0.30 - 62f"
+what = "From behind: Leonidas stands alone, everybody around him lies on the ground, in front of him the whole French army. He looks left, he looks right."
+
+[[shot]]
+id = "Q70b"
+at = "sparta - 0.30 - 36f"
+what = "His face: he sees it, he shuts his eyes. Then he opens them, and lifts the shield."
+
+[[shot]]
+id = "Q71"
+at = "sparta - 0.30"
+what = "The smoke opens: Leonidas, his men on the ground around him. 'This is Sparta!'"
+
+[[shot]]
+id = "Q71b"
+at = "sparta. - 0.06"
+what = "He runs and leaps into the bayonets, spear back, shield first."
+off = 4          # the first frames of the scene that are not shown
+scene = 37       # frames the scene was built for
+
+[[shot]]
+id = "Q71c"
+at = "sparta. + 1.13"
+what = "He throws the Guard aside, left, right; then a cannonball hits the shield. He goes down on one knee, the shield rolls away."
+off = 10          # the first frames of the scene that are not shown
+scene = 57       # frames the scene was built for
+
+[[shot]]
+id = "Q72"
+at = "iam - 0.22"
+what = "Up from the beaten king: Napoleon on the rock above him, guns and flag behind him, the sun. 'And I am Napoleon!'"
+
+[[shot]]
+id = "Q72b"
+at = "fell - 0.20"
+what = "The GEOGRAPHY banner falls towards us, behind it stands the French army. 'On Friday, geography fell.'"
+
+[[shot]]
+id = "Q73"
+at = "before - 0.12"
+what = "The long breakfast table, one plate still steaming, the army marches through the pass. 'Before breakfast.'"
+
+[[shot]]
+id = "Q74"
+at = "topgrade - 0.14"
+what = "At the other end of the table Max and Leo with their phones: a TopGrade quiz. 'Max and Leo had no commanders left, so they studied on TopGrade'"
+caption_until = 53     # frames: gone before "Correct!" comes up in the same place
+
+[[shot]]
+id = "Q75"
+at = "topgrade:and#-1 - 0.08"
+what = "They hold up their papers, both with an A. 'and passed on paper.'"
+
+[[shot]]
+id = "Q76"
+at = "lamb - 0.22"
+what = "Napoleon sits at the Spartans' table, napkin on, looks at the plate, then at us. 'Destiny has brought me this lamb chop.'"
+caption_y = 0.85     # under the lamb chop, not on it
+
+# ---- scenes that are not shots of their own
+
+[[shot]]
+id = "T41"
+extra = true
+length = 44
+what = "First half of Q32: the shore in the sun."
+
+[[shot]]
+id = "T42"
+extra = true
+length = 44
+what = "Second half of Q32: the same shore in the storm."
+
+[[shot]]
+id = "T44"
+extra = true
+length = 70
+what = "First half of Q49: Napoleon on the rearing horse, on our mountain."
+
+[[shot]]
+id = "T45"
+extra = true
+length = 70
+what = "Second half of Q49: the painting and its frame."
+
+[[shot]]
+id = "T50"
+extra = true
+length = 3
+what = "The picture for the cover."

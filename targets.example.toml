@@ -1,0 +1,13 @@
+# Other computers that may render for you. Copy this file to targets.toml (it stays on your computer) and use
+#     town draft myfilm --on studio
+# The other computer needs Blender and ssh access without a password; nothing else.
+
+[studio]
+host = "me@studio.local"                                             # as you would write it after `ssh`
+blender = "/Applications/Blender.app/Contents/MacOS/Blender"         # where Blender is on that computer
+jobs = 2                                                             # shots at the same time
+
+# [rented]                         # a rented computer with a graphics card works the same way
+# host = "ubuntu@203.0.113.7"
+# blender = "/opt/blender/blender"
+# jobs = 3

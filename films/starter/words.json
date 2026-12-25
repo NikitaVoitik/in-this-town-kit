@@ -1,0 +1,21 @@
+[
+{"word": "On", "start": 0.15, "end": 0.34, "at": "forgot", "line_start": 0.15},
+{"word": "Monday,", "start": 0.37, "end": 0.81, "at": "forgot"},
+{"word": "Max", "start": 0.95, "end": 1.16, "at": "forgot"},
+{"word": "forgot", "start": 1.19, "end": 1.61, "at": "forgot"},
+{"word": "his", "start": 1.64, "end": 1.85, "at": "forgot"},
+{"word": "homework.", "start": 1.88, "end": 2.51, "at": "forgot", "line_end": 2.77},
+{"word": "So", "start": 3.02, "end": 3.21, "at": "called", "line_start": 3.02},
+{"word": "he", "start": 3.24, "end": 3.43, "at": "called"},
+{"word": "called", "start": 3.46, "end": 3.88, "at": "called"},
+{"word": "Napoleon!", "start": 3.91, "end": 4.54, "at": "called", "line_end": 4.8},
+{"word": "How", "start": 5.3, "end": 5.51, "at": "how", "speaker": "Napoleon", "line_start": 5.3},
+{"word": "many", "start": 5.54, "end": 5.92, "at": "how", "speaker": "Napoleon"},
+{"word": "men", "start": 5.95, "end": 6.16, "at": "how", "speaker": "Napoleon"},
+{"word": "do", "start": 6.19, "end": 6.38, "at": "how", "speaker": "Napoleon"},
+{"word": "you", "start": 6.41, "end": 6.62, "at": "how", "speaker": "Napoleon"},
+{"word": "need?", "start": 6.65, "end": 6.88, "at": "how", "speaker": "Napoleon", "line_end": 7.14},
+{"word": "All", "start": 7.49, "end": 7.7, "at": "all", "speaker": "Max", "line_start": 7.49},
+{"word": "of", "start": 7.73, "end": 7.92, "at": "all", "speaker": "Max"},
+{"word": "them.", "start": 7.95, "end": 8.18, "at": "all", "speaker": "Max", "line_end": 8.44}
+]

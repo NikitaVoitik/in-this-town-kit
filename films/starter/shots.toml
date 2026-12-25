@@ -1,0 +1,28 @@
+# The shots in their order. `at` says when a shot starts, tied to the voice: engine/timeline.py explains it.
+# Each one is built by shots/<id>.py. `set` is a place from docs/library.md, `look` a mood from engine/moods.py.
+set = "05 Spectators and the mountain pass"
+end = "all. + 1.6"
+
+[[shot]]
+id = "S1"
+at = 0
+what = "Max alone in the field, he looks down at his empty hands."
+look = "gold"
+
+[[shot]]
+id = "S2"
+at = "called - 0.1"
+what = "Bang: Napoleon lands next to him in a cloud of dust."
+look = "gold"
+
+[[shot]]
+id = "S3"
+at = "how - 0.15"
+what = "Napoleon, close. He asks."
+look = "gold"
+
+[[shot]]
+id = "S4"
+at = "all - 0.15"
+what = "Max grins. The camera rises: nine hundred men are marching up behind him."
+look = "gold"

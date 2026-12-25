@@ -1,0 +1,15 @@
+# downloaded with `town assets pull`
+/assets/
+# made by the tools
+films/*/out/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+# yours alone
+/targets.toml
+.env
+films/*/voice.wav
+/dist/
+# made with ElevenLabs Music, may not be passed on as a file
+films/spartans/song.mp3

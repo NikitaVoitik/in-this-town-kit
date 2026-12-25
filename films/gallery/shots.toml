@@ -1,0 +1,245 @@
+# Everything in the library once: to see what there is (docs/library.md), and to test that all of it still works.
+#     town still gallery --at 0.6
+# There is no voice here, so the times are plain seconds.
+set = "05 Spectators and the mountain pass"
+end = 60
+
+[[shot]]
+id = "people"
+at = 0
+look = "gold"
+what = "Everybody with a rig of his own: the seven kids, and the commanders."
+
+[[shot]]
+id = "kings"
+at = 2
+look = "gold"
+what = "Generals and kings: Kutuzov in his chair, Alexander, Leonidas, Xerxes on the throne."
+
+[[shot]]
+id = "soldiers"
+at = 4
+look = "gold"
+what = "One man of every army."
+
+[[shot]]
+id = "riders"
+at = 6
+look = "gold"
+what = "Napoleon on Marengo with a kid behind him, and his cavalry."
+
+[[shot]]
+id = "cannons"
+at = 8
+look = "gold"
+what = "A row of cannons with their crews, and a line of muskets."
+
+[[shot]]
+id = "elephants"
+at = 10
+look = "gold"
+what = "Hannibal on an elephant, at a run, and two more behind."
+
+[[shot]]
+id = "wall"
+at = 12
+look = "gold"
+what = "The closed wall of the Spartans."
+
+[[shot]]
+id = "night"
+at = 14
+look = "night"
+what = "The Persian guard at night, with torches."
+
+[[shot]]
+id = "herd"
+at = 16
+look = "gold"
+what = "A crowd in which everybody goes his own way; three of them fly."
+
+[[shot]]
+id = "school"
+at = 18
+set = "02 School approach"
+look = "gold"
+what = "School children, and exam papers in the wind."
+
+[[shot]]
+id = "fire"
+at = 20
+look = "embers"
+what = "Somebody falls out of the sky, things burn."
+
+[[shot]]
+id = "snow"
+at = 22
+look = "blizzard"
+what = "Blizzard."
+
+[[shot]]
+id = "summer"
+at = 24
+look = "borodino"
+what = "Ripe fields and a road, a column of soldiers on it."
+
+[[shot]]
+id = "mud"
+at = 26
+set = "10 Waterloo • soaked"
+look = "mud"
+what = "Rain, mud and mist."
+
+[[shot]]
+id = "vanish"
+at = 28
+look = "gold"
+what = "A commander who has lost goes up in embers."
+
+[[shot]]
+id = "things"
+at = 30
+look = "gold"
+what = "Small things: exam, folded plane, tea, sword, flags."
+
+# ---- the finished places of assets/models/sets.blend, one script for all
+
+[[shot]]
+id = "square"
+at = 32
+set = "01 Founders Square"
+script = "place"
+eye = [0, -78, 16]
+target = [0, -38, 13.2]
+lens = 24
+what = "Founders Square"
+
+[[shot]]
+id = "approach"
+at = 34
+set = "02 School approach"
+script = "place"
+eye = [-4, -38, 5.9]
+target = [-0.8, 0.8, 14.7]
+lens = 25
+what = "School approach"
+
+[[shot]]
+id = "hall"
+at = 36
+set = "03 Exam hall"
+script = "place"
+eye = [-5, -41, 15]
+target = [-1.0, -1.8, 9.0]
+lens = 22
+what = "Exam hall"
+
+[[shot]]
+id = "class_day"
+at = 38
+set = "04 Classroom • day"
+script = "place"
+eye = [-5, -19, 9.5]
+target = [3.0, 19.4, 2.7]
+lens = 24
+what = "Classroom • day"
+
+[[shot]]
+id = "class_night"
+at = 40
+set = "04 Classroom • nightfall"
+script = "place"
+eye = [-1.6, -15.5, 8]
+target = [1.6, 24.1, 2.8]
+lens = 25
+what = "Classroom • nightfall"
+
+[[shot]]
+id = "pass"
+at = 42
+set = "05 Spectators and the mountain pass"
+script = "place"
+eye = [-7, -144, 66]
+target = [-3.8, -105.6, 55.6]
+lens = 27
+what = "Spectators and the mountain pass"
+
+[[shot]]
+id = "hill"
+at = 44
+set = "06 Pratzen Heights"
+script = "place"
+eye = [-16, -123, 21]
+target = [-14.4, -83, 19.4]
+lens = 28
+what = "Pratzen Heights"
+
+[[shot]]
+id = "history"
+at = 46
+set = "07 History examination"
+script = "place"
+eye = [-15, 6.6, 8.2]
+target = [8.2, 38.2, 1.0]
+lens = 34
+what = "History examination"
+
+[[shot]]
+id = "moscow"
+at = 48
+set = "08 Moscow • red walls"
+script = "place"
+eye = [0, -59, 6.2]
+target = [0, -20.2, 15.0]
+lens = 23
+what = "Moscow • red walls"
+
+[[shot]]
+id = "ring"
+at = 50
+set = "09 The encirclement"
+script = "place"
+eye = [-6, -19, 4.1]
+target = [5.2, 19.0, 9.3]
+lens = 29
+what = "The encirclement"
+
+[[shot]]
+id = "clay_dry"
+at = 52
+set = "10 Waterloo • drying"
+script = "place"
+eye = [3, -32, 10]
+target = [1.4, 7.6, 6.0]
+lens = 28
+what = "Waterloo • drying"
+
+[[shot]]
+id = "clay_wet"
+at = 54
+set = "10 Waterloo • soaked"
+script = "place"
+eye = [3, -32, 10]
+target = [1.4, 7.6, 6.0]
+lens = 28
+what = "Waterloo • soaked"
+
+[[shot]]
+id = "clay_eve"
+at = 56
+set = "10 Waterloo • sunset"
+script = "place"
+eye = [3, -17, 4]
+target = [-3.8, 22.2, 2.0]
+lens = 28
+what = "Waterloo • sunset"
+
+[[shot]]
+id = "room"
+at = 58
+set = "11 Homework"
+script = "place"
+eye = [-4, -21, 9.1]
+target = [2.8, 18.2, 4.7]
+lens = 21
+what = "Homework"
