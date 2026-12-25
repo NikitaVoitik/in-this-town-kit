@@ -9,8 +9,8 @@ description: Build a new person, army, thing, place or effect. Use when a film n
 
 ## 1. Look for the nearest one
 
-Search `library/` and `films/spartans/stage/`. Most new things are an old one in other clothes: a commander starts from `leonidas()` in
-`library/people/greeks/kings.py`, an army from the Austrians in `films/spartans/stage/marengo.py`.
+Search `library/`. Most new things are an old one in other clothes: a commander starts from `leonidas()` in
+`library/people/greeks/kings.py`, an army from the Spartans in `library/people/greeks/men.py`.
 
 ## 2. Decide where it lives
 

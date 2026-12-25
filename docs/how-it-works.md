@@ -30,7 +30,7 @@ sound.py ───mix──> out/sound.wav ────────────�
 | other colours of the picture | `grade` in `film.toml`, `pipeline/grade.py`; for sky and light `engine/moods.py` |
 | something every shot should be able to do | a method in the fitting file of `engine/` |
 | a new army | `library/armies/soldiers.py`, `enlist()`; example at the end of `library/people/greeks/men.py` |
-| two scenes that melt into each other | `made_from` in `shots.toml` and `films/spartans/blends/` |
+| two scenes that melt into each other | `made_from = ["A", "B"]` in `shots.toml`, and `films/myfilm/blends/ID.py`: it gets both folders of pictures and writes the mixed ones (`pipeline/make.py`) |
 | another place for the big files | `TOWN_ASSETS=/path` in the environment |
 
 ## A new version of the assets

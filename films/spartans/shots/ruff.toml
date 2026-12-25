@@ -1,2 +1,0 @@
-extend = "../../../pyproject.toml"
-builtins = ["s"]   # the Shot, given to every script

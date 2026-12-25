@@ -1,11 +1,9 @@
 # What is in the library
 
-Everything on these pages is built by `films/gallery`, one short script each: look there for how to use a thing.
-`town still gallery riders` makes one picture again.
+`films/gallery` has one short script for everything on this page: look there for how to use a thing. To see it all on one page, run
+`town still gallery --at 0.6 --open`, or `town still gallery riders` for a single one.
 
 ## People
-
-![people, kings, soldiers and cannons](pictures/people.jpg)
 
 | who | how | faces |
 |---|---|---|
@@ -37,8 +35,6 @@ A thousand men cost nearly nothing. What costs time is men close to the camera, 
 
 ## Weather, fire and effects
 
-![crowds, school, fire, snow, fields, mud](pictures/effects.jpg)
-
 | | |
 |---|---|
 | dust, mist, rain, flying embers, papers in the wind | `s.dust`, `s.fog`, `s.rain`, `s.motes`, `s.gale` |
@@ -67,9 +63,7 @@ They are tables of numbers in `engine/moods.py`; add your own there. A shot can 
 
 ## Places
 
-![the places](pictures/places.jpg)
-
-`set` in `shots.toml`, for one shot or for the whole film. From left to right:
+`set` in `shots.toml`, for one shot or for the whole film:
 
 | | | |
 |---|---|---|
@@ -80,11 +74,9 @@ They are tables of numbers in `engine/moods.py`; add your own there. A shot can 
 | `10 Waterloo • sunset` | `11 Homework` | |
 
 `05` is the best one to start with: a wide green field with mountains behind it, flat between y = -40 and y = 180. `s.z(x, y)` is the height of
-the ground. The narrow road by the sea is not a finished file, it is code: `films/spartans/stage/road.py`.
+the ground.
 
 ## Things
-
-![small things, riders, an elephant, a wall of shields](pictures/things.jpg)
 
 `s.paper`, `s.plane`, `s.teaset`, `s.gladius`, `s.standard` (a flag of any army), `white_flag`. From `props.blend` with `s.prop("18 Phone", ...)`:
 02 Fallen helm, 03 Imperial litter, 07 Pass crossing, 11 Caisson, 11 Gun crew, 11 Grande batterie, 11 Ballistics, 12 Alarm,

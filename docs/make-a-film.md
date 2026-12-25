@@ -93,5 +93,6 @@ town cover myfilm
 
 The cover is one frame with a title on it; `[cover]` in `film.toml` says which frame and what it reads.
 
-Captions come from the words by themselves. If a line breaks in a bad place, write it into `breaks` in `film.toml`
-(see `films/spartans/film.toml`). `caption_y = 0.4` in a shot moves its captions away from something the viewer should see.
+Captions come from the words by themselves. If a line breaks in a bad place, write it into `breaks` in `film.toml`:
+`breaks = ["If he loses | even one exam, | he's gone forever!"]`. `caption_y = 0.4` in a shot moves its captions away from
+something the viewer should see.

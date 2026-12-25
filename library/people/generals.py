@@ -1,4 +1,4 @@
-"""Two generals of 1812, and the furniture of a defeat.
+"""Two generals of 1812, and a folding chair.
 
 kutuzov(s, pos, yaw=0, mood=None)                     moods: neutral (tired, the bad eye half shut), shut, one, wide, smirk
 alexander(s, pos, yaw=0, mood=None, sabre=False)      moods: arrogant (default), neutral, angry, smirk, shocked, shut
@@ -8,8 +8,7 @@ act(s, a, (frame, mood), ...)                         changes the face, the lips
 hand_to(s, a, "Left", (frame, (x, y, z)), ...)        puts a hand to a place in his own space (chest y -0.6, shoulders z 1.75, eyes z 2.7)
 sway(s, a, power)                                     wind in Alexander's plumes
 
-folding_chair(s, pos, yaw) -> root                    sit(s, a, chair) puts him in it; afterwards move the chair, not him
-iron_cage(s, pos, yaw) -> root                        root["door"] is the hinge: rotation_euler.z 0 = shut, -1.9 = open. put_in(s, cage, chair)"""
+folding_chair(s, pos, yaw) -> root                    sit(s, a, chair) puts him in it; afterwards move the chair, not him"""
 
 import math
 import random
@@ -1301,130 +1300,6 @@ def sit(s, a, chair, lean=-7):
     if lean:
         s.gesture(a, (0, lean, 0, 0), (1, lean, 0, 0), bone="UpperTorso")
     return a
-
-
-# ---------------------------------------------------------------- the iron cage
-def _iron():
-    m = bpy.data.materials.get("Cage iron")
-    if not m:
-        m = bpy.data.materials.new("Cage iron")
-        m.use_nodes = True
-        b = m.node_tree.nodes["Principled BSDF"]
-        b.inputs["Base Color"].default_value = (*linear_rgb("#3a4152"), 1)
-        b.inputs["Metallic"].default_value = 0.45
-        b.inputs["Roughness"].default_value = 0.42
-    return m
-
-
-def iron_cage(s, pos, yaw=0):
-    root = empty("Iron cage", pos, yaw)
-    W, D, Z0, Z1 = 2.80, 2.55, 1.05, 7.35
-    m = _iron()
-    root["floor"] = Z0 + 0.10
-    I = "#ffffff"
-    g = Mesh()
-    for z, b_ in ((Z0, 0.30), (Z1, 0.26), (4.25, 0.16)):
-        for h in (-1, 1):
-            g.box((h * W, 0, z), (b_, 2 * D + b_, b_), I, 0.03)
-        g.box((0, D, z), (2 * W + b_, b_, b_), I, 0.03)
-        if z != 4.25:
-            g.box((0, -D, z), (2 * W + b_, b_, b_), I, 0.03)
-    for h in (-1, 1):
-        for k in (-1, 1):
-            g.box((h * W, k * D, (Z0 + Z1) / 2), (0.30, 0.30, Z1 - Z0), I, 0.04)
-            g.ball((h * W, k * D, Z1 + 0.30), (0.22, 0.22, 0.26), I, 12)
-        for i in range(1, 8):
-            y = -D + 2 * D * i / 8
-            g.tube((h * W, y, Z0), (h * W, y, Z1), 0.085, I, 10)
-        g.box((h * 1.86, -D, (Z0 + Z1) / 2), (0.20, 0.22, Z1 - Z0), I, 0.03)
-        g.tube((h * 2.33, -D, Z0), (h * 2.33, -D, Z1), 0.085, I, 10)
-        g.box((h * 2.33, -D, 4.25), (0.94, 0.14, 0.16), I, 0.02)
-    for i in range(1, 9):
-        x = -W + 2 * W * i / 9
-        g.tube((x, D, Z0), (x, D, Z1), 0.085, I, 10)
-    for i in range(1, 8):
-        x = -W + 2 * W * i / 8
-        g.tube((x, -D, Z1), (x, D, Z1), 0.075, I, 8)
-    for y in (-0.85, 0.85):
-        g.box((0, y, Z1), (2 * W, 0.14, 0.12), I, 0.02)
-    g.tube((0, 0, Z1 + 0.05), (0, 0, Z1 + 0.35), 0.13, I, 10)  # the ring on the roof
-    for i in range(18):
-        p, q = [V((0.36 * cos(tau * j / 18), 0, Z1 + 0.68 + 0.36 * sin(tau * j / 18))) for j in (i, i + 1)]
-        g.tube(p, q, 0.075, I, 8)
-    for h in (-1, 1):
-        g.beam((h * 1.6, D, 3.55), (h * 1.6, D + 0.95, 3.65), 0.17, 0.17, I, 0.03)  # the push bar
-    g.tube((-1.95, D + 0.95, 3.65), (1.95, D + 0.95, 3.65), 0.125, I, 12)
-    for h in (-1, 1):
-        g.box((0, h * 1.75, 0.62), (2 * W + 0.55, 0.20, 0.20), I, 0.03)
-        for k in (-1, 1):
-            g.box((k * (W - 0.25), h * 1.75, 0.82), (0.24, 0.34, 0.42), I, 0.03)
-    o = g.finish("Cage bars", mat=m)
-    o.parent = root
-    f = Mesh()
-    n = 9
-    for i in range(n):
-        f.box(
-            (-W + 0.12 + (2 * W - 0.24) * (i + 0.5) / n, 0, Z0 + 0.05),
-            ((2 * W - 0.24) / n - 0.03, 2 * D - 0.1, 0.12),
-            ("#6b4326", "#7a4d2c", "#5f3b21")[i % 3],
-            0.02,
-        )
-    for h in (-1, 1):
-        for i in range(12):
-            f.ball((-W + 0.25 + (2 * W - 0.5) * i / 11, h * (D + 0.13), Z0), (0.055, 0.04, 0.055), "#aab3c2", 8)
-    o = f.finish("Cage floor")
-    o.parent = root
-    wheels = []
-    for wx in (-1, 1):
-        for wy in (-1, 1):
-            g = Mesh()
-            g.turned([(-0.13, 0.42), (-0.13, 0.55), (0.13, 0.55), (0.13, 0.42)], I, 26, False, False)
-            g.tube((0, 0, -0.20), (0, 0, 0.20), 0.13, I, 10)
-            for i in range(3):
-                a_ = i * pi / 3
-                d = V((cos(a_), sin(a_), 0)) * 0.46
-                g.beam(-d, d, 0.12, 0.10, I)
-            o = g.finish("Cage wheel", mat=m)
-            o.data.transform(R("Y", pi / 2))
-            o.parent = root
-            o.location = (wx * (W + 0.32), wy * 1.75, 0.55)
-            wheels.append(o)
-    hinge = empty("Cage door", (-1.74, -D - 0.02, 0), 0, root)
-    g = Mesh()
-    L = 3.48
-    for x in (0.10, L - 0.10):
-        g.box((x, 0, (Z0 + Z1) / 2), (0.17, 0.17, Z1 - Z0 - 0.5), I, 0.03)
-    for z in (Z0 + 0.32, 4.25, Z1 - 0.32):
-        g.box((L / 2, 0, z), (L, 0.17, 0.18), I, 0.03)
-    for i in range(1, 6):
-        x = L * i / 6
-        g.tube((x, 0, Z0 + 0.3), (x, 0, Z1 - 0.3), 0.085, I, 10)
-    for z in (2.2, 6.2):
-        g.tube((0, 0, z - 0.22), (0, 0, z + 0.22), 0.15, I, 10)
-    o = g.finish("Cage door bars", mat=m)
-    o.parent = hinge
-    g = Mesh()
-    x = L - 0.12
-    g.box((x, -0.16, 3.62), (0.66, 0.24, 0.62), "#d99a2e", 0.06)
-    g.box((x, -0.285, 3.60), (0.11, 0.03, 0.24), "#2a1c10")
-    g.ball((x, -0.285, 3.70), (0.09, 0.03, 0.09), "#2a1c10", 10)  # a big brass padlock
-    for i in range(10):
-        p, q = [V((x + 0.20 * cos(pi * j / 10), -0.14, 3.92 + 0.26 * sin(pi * j / 10))) for j in (i, i + 1)]
-        g.tube(p, q, 0.055, "#aab3c2", 8)
-    o = g.finish("Padlock")
-    o.parent = hinge
-    root["door"] = hinge
-    root["wheels"] = [o.name for o in wheels]
-    root["radius"] = 0.55
-    return root
-
-
-def put_in(s, cage, chair, y=0.15):
-    chair.parent = cage
-    chair.location = (0, y, cage["floor"])
-    chair.rotation_euler = (0, 0, 0)
-    cage["chair"] = chair
-    return cage
 
 
 # ---------------------------------------------------------------- hands

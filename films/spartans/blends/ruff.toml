@@ -1,2 +1,0 @@
-extend = "../../../pyproject.toml"
-builtins = ["parts", "out", "frames", "length"]   # given to every script by pipeline/make.py

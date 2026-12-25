@@ -4,14 +4,14 @@ Make "In this town..." videos, the Roblox-style story shorts for TikTok, YouTube
 [Blender](https://www.blender.org) and Python. You write a script and a few small shot files; one command turns them into a finished
 vertical video with voices, moving lips, word-by-word captions, sound effects and music.
 
-![Clips from a finished film: Spartans, cannons, Caesar, ships in a storm, Napoleon](docs/pictures/preview.webp)
+![Clips from a finished film: Spartans, cannons, Caesar and his legions, Napoleon](docs/pictures/preview.webp)
 
 - **Blocky people who act:** seven kids, Napoleon, Wellington, Caesar, Hannibal, Leonidas, Xerxes and others. Faces, gestures, lips that follow the voice.
-- **Armies of thousands:** Spartans, Romans, Napoleon's Guard, school subjects in uniform; cannons, horses, elephants, ships.
+- **Armies of thousands:** Spartans, Romans, Napoleon's Guard, school subjects in uniform; cannons, horses, elephants.
 - **Places and weather:** a town square, a school, an exam hall, a mountain pass, Moscow, Waterloo; rain, snow, mud, fire.
 - **All of it is code,** so a film can be changed at any time: change a line in the script, and every shot after it moves along.
 
-It is the kit behind a real three-minute film, which is in here as an example.
+The clips are from a three-minute film made with it.
 
 ## Start
 
@@ -22,17 +22,13 @@ You need [Blender](https://www.blender.org/download/) 5.2 or newer, [ffmpeg](htt
 git clone https://github.com/NikitaVoitik/in-this-town-kit
 cd in-this-town-kit
 uv sync                        # Python packages
-uv run town assets pull        # models, textures, sounds (about 140 MB)
+uv run town assets pull        # models, textures, sounds (about 113 MB)
 uv run town doctor             # is everything here?
 uv run town draft starter      # -> films/starter/out/starter_draft.mp4
 ```
 
-That is a ten second film with four shots:
-
-![four pictures of the starter film](docs/pictures/starter.jpg)
-
-Everybody hums in it, because voices need a key from [ElevenLabs](https://elevenlabs.io) (or your own recordings). The rest works
-without any account. To make your own film: [docs/make-a-film.md](docs/make-a-film.md).
+That is a ten second film with four shots. Everybody hums in it, because voices need a key from
+[ElevenLabs](https://elevenlabs.io) (or your own recordings). The rest works without any account. To make your own film: [docs/make-a-film.md](docs/make-a-film.md).
 
 ## With an AI agent
 
@@ -47,11 +43,9 @@ match."* The skills in [.agents/skills](.agents/skills) show it how: `new-film` 
 | `engine/` | what every shot can do: camera, light, people, troops, smoke, lips, the film look. Knows nothing about any film. |
 | `library/` | what you can put into a shot: people, armies, horses, cannons, fire, snow, fields, and the code that models the people |
 | `pipeline/` | from script to video: voices, timing, building, rendering, captions, sound, checks. The `town` command. |
-| `films/` | one folder per film. `starter` to copy from, `spartans` as a big example (90 shots, 3 minutes), `gallery` shows the library. |
+| `films/` | one folder per film. `starter` is the one to copy from, `gallery` shows everything in the library, one short shot each. |
 | `assets/` | the big files. Not in git: `town assets pull` gets the version that belongs to your copy of the code. |
 | `docs/` | how to make a film, a shot, a new person; how to render on another computer |
-
-![people, kings, soldiers and cannons](docs/pictures/people.jpg)
 
 ## The commands
 
@@ -85,7 +79,6 @@ Rendering happens on your computer, or on any other one you point it at: [docs/r
 - **Code:** [MIT](LICENSE).
 - **Models, textures and sounds** from the download: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with a link to this
   repository. The bodies are built on Roblox's own free template, so name Roblox too; [CREDITS.md](CREDITS.md) has the details.
-- **The film `spartans`** (script, voices, its pictures) is here to learn from. Please make your own film instead of uploading this one.
 
 In a video a line in the description is enough, for example: *Made with github.com/NikitaVoitik/in-this-town-kit*.
 

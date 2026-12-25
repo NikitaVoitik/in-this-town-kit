@@ -53,5 +53,5 @@ with the next build, so write down the numbers and put them into the script.
 
 ## Bigger places
 
-When several shots share a place or a formation, put it into a module of the film and import it:
-`films/spartans/stage/` is one mountain road with a wall, a camp and a sea, used by sixty shots.
+When several shots share a place or a formation, put it into a module of the film, for example `films/myfilm/stage/road.py`, and import it:
+`from films.myfilm.stage.road import road`.

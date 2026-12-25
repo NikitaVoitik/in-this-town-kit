@@ -11,5 +11,3 @@ __pycache__/
 .env
 films/*/voice.wav
 /dist/
-# made with ElevenLabs Music, may not be passed on as a file
-films/spartans/song.mp3

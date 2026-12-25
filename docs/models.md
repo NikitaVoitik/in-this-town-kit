@@ -50,16 +50,16 @@ follow the voice by themselves.
 ## An army
 
 `enlist("Zulu", build)` in `library/armies/soldiers.py`. `build(army, hero, phase, mode, standard, slope)` returns the mesh of one man at one moment
-(`phase` 0 to 1) of a movement (`mode`). `hero` asks for the detailed version. The shortest way is a French soldier in other clothes:
-`films/spartans/stage/marengo.py` makes the white Austrians in a few lines. Import your module in `library/armies/roster.py`, and
+(`phase` 0 to 1) of a movement (`mode`). `hero` asks for the detailed version. The Spartans and the Persians at the end of
+`library/people/greeks/men.py` join this way. Import your module in `library/armies/roster.py`, and
 `s.troops`, `s.one` and `Herd` know the new name.
 
 ## A place
 
 - **A finished file:** make a new scene in `assets/models/sets.blend`, called for example `12 Harbour`, with a world and a sun, and use
   `set = "12 Harbour"`. If the ground is not flat, add its height function to `library/places/heights.py`; otherwise people sink in.
-- **Code:** a module that empties a loaded set and builds the land from a height function. `films/spartans/stage/road.py` is a big example,
-  `library/nature/fields.py` a smaller one. Better for places that many shots see from different sides.
+- **Code:** a module that empties a loaded set and builds the land from a height function. `library/nature/fields.py`
+  is an example. Better for places that many shots see from different sides.
 
 ## A face, a picture
 
