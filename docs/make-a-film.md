@@ -37,8 +37,8 @@ Without a key you get hums of the right length, which is enough to build the who
 ELEVENLABS_API_KEY=...
 ```
 
-and the ids of the voices you like into `film.toml`. A line is only spoken again when its text or its voice changes, so
-running `town voices` often costs nothing. `take = 2` in a line gives you another try with the same words. To use your own
+and the ids of the voices you like into `film.toml`: [voices.md](voices.md) has the ones of the Napoleon films.
+A line is only spoken again when its text or its voice changes, so running `town voices` often costs nothing. `take = 2` in a line gives you another try with the same words. To use your own
 recording, put it into `films/myfilm/voice/` and write `audio = "me.wav"` in the line.
 
 Clips from films and songs you do not own can get a video blocked. Check it with a private YouTube upload before you publish.

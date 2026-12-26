@@ -3,7 +3,7 @@ grade = "plain"         # the colours of the finished picture: "plain", "war", o
 start = 0.15            # seconds before the first word
 
 # Who speaks. Put the id of an ElevenLabs voice here and your key in .env, then run `town voices`.
-# Without them everybody hums, which is enough to build the whole film.
+# Without them everybody hums, which is enough to build the whole film. Voices to copy: docs/voices.md
 [voices.narrator]
 # id = "..."
 # pitch = 1.2           # 1.2 = higher and faster, like a record that runs too fast

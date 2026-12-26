@@ -21,7 +21,8 @@ and effect. Read all three before step 3.
 
 1. **Check the machine:** `uv run town doctor`. Pass on what it says is missing and stop until it prints `ready`.
 2. **Script:** `uv run town new NAME`, then use the `film-script` skill. Stop here until the user says yes to the script.
-3. **Voices:** `uv run town voices NAME`, then `uv run town plan NAME`. Without a key everybody hums and the timing still works, so go on.
+3. **Voices:** copy who speaks from `docs/voices.md` into `film.toml`, then `uv run town voices NAME` and
+   `uv run town plan NAME`. Without a key everybody hums and the timing still works, so go on.
 4. **Shot list:** write `shots.toml` for the whole film before any shot script. A new picture every 1 to 3 seconds, each with a `what` that
    somebody could draw from. Every person, army and place in it exists in `docs/library.md`; for one that does not, use `add-to-library`.
 5. **Shots:** write one script, run `uv run town still NAME SHOT`, open the page it prints, fix, go on to the next. Start from the nearest

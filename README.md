@@ -70,7 +70,7 @@ Rendering happens on your computer, or on any other one you point it at: [docs/r
 
 ## Read on
 
-[Make a film](docs/make-a-film.md) · [Write a shot](docs/write-a-shot.md) · [What is in the library](docs/library.md) ·
+[Make a film](docs/make-a-film.md) · [Voices](docs/voices.md) · [Write a shot](docs/write-a-shot.md) · [What is in the library](docs/library.md) ·
 [New people, things and places](docs/models.md) · [Rendering](docs/rendering.md) · [How it is put together](docs/how-it-works.md) ·
 [Where things come from](CREDITS.md)
 
